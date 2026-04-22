@@ -60,3 +60,16 @@ C++ is designed for speed. Usually, it waits until it has a big "bucket" of char
 If we didn't use pubsync(), the program might wait 50ms for every character, but you wouldn't see anything until the very end, and then the whole sentence would pop up at once.
 
 pubsync() (Public Sync) forces the "bucket" to empty onto the screen immediately after every single letter. // copied from tutorial
+
+
+
+SO I have just completed my demo world of no lights game on 22/04/2026 or 2026/22/04, its not perfect since its for my own learning , And I can proudly say that I learned a lot of things , 
+1. I learned the use of reference and how reference works in memory management , and speeding up the task, why we use reference with strings or constructors or sometimes while calling because we want it to change in the source directly rathr than creating a copy.
+2. I learned the benefit of using constructors that it saves time , and also how instantion works
+3. I used some dsa stuffs like linear search , learned the use of algorithm
+4. I learned how to print stuffs of my vectors and take things out of vectors or how to pass stuffs inside it.
+5. I learned how to loop through an vector and search for an item and how to call it like this hasItem(the stuff u want to search)
+6. I got good in oops
+7. learned new functions like pushbakc and transform etc...
+
+AND now I will start an another project and learn new stuffs.
