@@ -73,3 +73,56 @@ SO I have just completed my demo world of no lights game on 22/04/2026 or 2026/2
 7. learned new functions like pushbakc and transform etc...
 
 AND now I will start an another project and learn new stuffs.
+
+
+learned the alternating case code 
+
+#include <cctype>
+#include <string>
+using namespace std;
+string to_alternating_case(const string& str)
+  
+{
+  string result ="";
+  for (char c : str)
+    {
+    if(islower(c)){
+      result += (char)toupper(c);
+    }
+       else if(isupper(c)){
+         result += (char)tolower(c);
+       }
+    else {
+      result += c;
+    }
+  }
+	return result;
+}
+
+
+
+*Split strings  
+examples 
+* 'abc' =>  ['ab', 'c_']
+* 'abcdef' => ['ab', 'cd', 'ef']
+
+#include <string>
+#include <vector>
+using namespace std;
+
+std::vector<std::string> solution(const std::string &s)
+{
+  vector<string> result;
+  string copy = s;
+  if(copy.length() % 2 != 0){
+    copy += '_';
+  }
+  for (int i = 0; i < copy.length(); i += 2) {
+    string pair = copy.substr(i, 2); 
+    
+    result.push_back(pair);
+}
+    return result; // Your code here
+}
+
+I learned about 
